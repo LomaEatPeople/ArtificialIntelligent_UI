@@ -1,0 +1,69 @@
+# Dependency directories
+node_modules/
+jspm_packages/
+bower_components/
+
+# Build outputs
+dist/
+build/
+out/
+release/
+*.app
+*.exe
+*.dmg
+*.zip
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Environment variables & Secrets
+.env
+.env.local
+*.pem
+
+# OS metadata
+.DS_Store
+Thumbs.db
+.directory
+
+# IDE / Editor configs
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+
+# Testing
+coverage/
+.nyc_output
+
+# Temporary files
+.cache/
+.eslintcache
+.stylelintcache
+# Dependency directories (สำคัญที่สุด)
+node_modules/
+
+# OS metadata
+.DS_Store
+Thumbs.db
+
+# Build outputs
+dist/
+out/
+
+# Environment variables
+.env
+
+node_modules/
+.env
+dist/
+out/
+.DS_Store
